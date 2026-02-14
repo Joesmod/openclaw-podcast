@@ -1,0 +1,26 @@
+# Large binaries
+*.bmp
+*.wav
+*.mp4
+*.mp3
+*.zip
+*.png
+
+# Caches
+__pycache__/
+tts_cache/
+audio_cache/
+episodes/
+v4_cache/
+v5_cache/
+
+# Rhubarb binary
+rhubarb/
+
+# Test outputs
+test_frame_*
+test_out*
+test_output*
+
+# Logs
+*.log
